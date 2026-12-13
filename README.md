@@ -54,7 +54,7 @@ pulseguard/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-github-username>/pulseguard-uptime-monitor.git
+git clone https://github.com/MSanthosh2006/pulseguard-uptime-monitor.git
 cd pulseguard-uptime-monitor
 ```
 
