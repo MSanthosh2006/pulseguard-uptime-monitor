@@ -107,12 +107,13 @@ Runs 8 automated Jest + Supertest checks covering health status, validation erro
 ## Screenshots
 
 ### Monitoring Dashboard
-
+[./screenshots/dashboard.png]
 
 ### Service Latency Chart & Ping Logs
-
+[./screenshots/service-detail.png]
 
 ### Incidents & Postmortem Notes
+[./screenshots/incidents.png]
 
 
 ## AI Development Experience (Code0 VS Code Extension)
